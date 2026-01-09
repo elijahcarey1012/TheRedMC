@@ -1,0 +1,12 @@
+11       =   Lavander Town
+13       =   Pokecenter theme
+blocks   =   Bicycle theme
+cat      =   Route 1
+chirp    =   Route 3
+far      =   Oak´s Lab / Pokemon lab
+mall     =   Pokemart theme  
+mellohi  =   SS. Anne theme
+stal     =   Victory Road
+strad    =   Trainer Battle
+wait     =   Elite Four / Gym battle
+ward     =   Champion Rival Battle

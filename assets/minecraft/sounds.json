@@ -1,0 +1,88 @@
+{
+	"music.game": {
+		"category": "music",
+		"sounds": [
+		{
+			"name": "music/pixelmon/a_simple_moment_by_the_sea",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/dawnrider_2022",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/across_the_desert",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/clear_skies",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/dawn",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/distant_shores",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/dusk",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/from_peak_to_peak",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/journey_to_the_sky",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/midnight",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/moonlight",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/nightfall",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/on_the_wings_of_adventure_2022",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/pixelmon_waltz",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/the_enchanted_forest",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/the_passing_seasons_2022",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/the_frozen_land",
+			"stream": true
+		},
+		{
+			"name": "music/pixelmon/the_great_plains",
+			"stream": true
+		}		]
+	},
+	"music.menu": {
+		"category": "music",
+		"replace": true,
+		"sounds": [
+		{
+			"name": "music/pixelmon/the_passing_seasons_2022",
+			"volume": 0.7,
+			"stream": true
+		}]
+	}
+}
